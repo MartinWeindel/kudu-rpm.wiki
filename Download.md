@@ -1,1 +1,3 @@
-Download the current release [1.5.0-1](https://missing)
+Download the current release [1.5.0-1](https://github.com/MartinWeindel/kudu-rpm/releases/tag/1.5.0-1)
+
+[RPM binaries for Apache Kudu 1.5.0 on CentOS 7](https://github.com/MartinWeindel/kudu-rpm/releases/download/1.5.0-1/kudu-1.5.0-1.x86_64.rpm)
